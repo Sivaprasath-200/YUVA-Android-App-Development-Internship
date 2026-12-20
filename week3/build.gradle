@@ -1,0 +1,5 @@
+// Top-level build file for PocketSpend (Android Studio — Java)
+// Compatible with Android Gradle Plugin 9.x / Gradle 9.x (or drop app/src/main into a new Empty Views Activity project)
+plugins {
+    id 'com.android.application' version '9.2.0' apply false
+}

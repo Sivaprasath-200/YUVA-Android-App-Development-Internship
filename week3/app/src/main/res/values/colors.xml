@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary PocketSpend Brand Palette -->
+    <color name="navy">#0B2545</color>
+    <color name="teal">#0F4C5C</color>
+    <color name="emerald">#059669</color>
+    <color name="emerald_dark">#047857</color>
+    <color name="emerald_light">#D1FAE5</color>
+    <color name="emerald_bg">#ECFDF5</color>
+    <color name="emerald_border">#A7F3D0</color>
+    <color name="offline_bg">#134E4A</color>
+
+    <!-- Neutrals -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_slate">#F8FAFC</color>
+    <color name="charcoal">#1F2937</color>
+    <color name="slate_muted">#64748B</color>
+    <color name="slate_light">#94A3B8</color>
+    <color name="slate_on_dark">#CBD5E1</color>
+    <color name="border_color">#CBD5E1</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- Destructive / Alerts -->
+    <color name="rose">#BE123C</color>
+    <color name="rose_light">#FFE4E6</color>
+
+    <!-- Category Badge Accents -->
+    <color name="cat_food_bg">#FEF3C7</color>
+    <color name="cat_food_fg">#D97706</color>
+    <color name="cat_travel_bg">#D1FAE5</color>
+    <color name="cat_travel_fg">#047857</color>
+    <color name="cat_study_bg">#EDE9FE</color>
+    <color name="cat_study_fg">#6D28D9</color>
+    <color name="cat_bills_bg">#DBEAFE</color>
+    <color name="cat_bills_fg">#1D4ED8</color>
+    <color name="cat_shopping_bg">#FFE4E6</color>
+    <color name="cat_shopping_fg">#BE123C</color>
+    <color name="cat_other_bg">#E2E8F0</color>
+    <color name="cat_other_fg">#475569</color>
+</resources>

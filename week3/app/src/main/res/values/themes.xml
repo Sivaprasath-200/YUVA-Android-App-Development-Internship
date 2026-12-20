@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PocketSpend" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/emerald</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="android:colorBackground">@color/bg_slate</item>
+        <item name="android:textColorPrimary">@color/charcoal</item>
+        <item name="android:textColorSecondary">@color/slate_muted</item>
+    </style>
+
+    <style name="PocketSpend.NavActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/emerald_light</item>
+    </style>
+</resources>
